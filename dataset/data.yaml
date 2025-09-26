@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['full_sleeve', 'half_sleeve', 'pants_full']
+
+roboflow:
+  workspace: yolosegmentation-xzdyv
+  project: clothing-segmentation-y5fuf
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/yolosegmentation-xzdyv/clothing-segmentation-y5fuf/dataset/1
